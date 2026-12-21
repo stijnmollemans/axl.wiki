@@ -2,16 +2,20 @@
 
 ## For people who use an assistant
 
-**Can I use AXL today?** To try it and to build with it: yes. As a finished product: no. There is
-no app, and someone with some technical knowledge has to set it up.
+**Can I use AXL today?** To try it and to build with it: yes. As a finished product: no. The
+[app](https://stijnmollemans.github.io/axl/#download) shows AXL and lets you try it; connecting an
+assistant to a real device still takes someone with some technical knowledge.
 
-**What do I need?** For the demo: a computer with Python 3.10 or newer. For real use: your
+**What do I need?** For the demo: the app (Windows, macOS on Apple silicon, Linux), or a computer
+with Python 3.10 or newer. For real use: your
 assistant, the bridge that comes with AXL, and a device or program that speaks AXL or sits behind
 a bridge or an adapter.
 
 **Does it work with my assistant?** With assistants that speak MCP, such as Claude Desktop and
 Claude Code, through the [MCP bridge](https://github.com/stijnmollemans/axl/blob/main/docs/mcp-bridge.md), and with agents that speak A2A through
-the [A2A bridge](https://github.com/stijnmollemans/axl/blob/main/docs/a2a-bridge.md). Any other model can learn the language from the primer.
+the [A2A bridge](https://github.com/stijnmollemans/axl/blob/main/docs/a2a-bridge.md). A model without either learns the
+language from the primer. How well depends on the model: see
+[which models were measured](https://github.com/stijnmollemans/axl/blob/main/docs/models.md).
 
 **Do my devices have to know AXL?** No. A device speaks AXL itself (the C core fits chips from
 40 kB), sits behind a bridge, or gets an adapter on the last metre of cable, as for

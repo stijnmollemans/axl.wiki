@@ -32,9 +32,10 @@ AXL is built for repetitive work where speed and certainty matter.
 | Retail, transport | A shop checks the cold chain when goods arrive | The logger signs the summary of the trip; neither carrier nor shop can change the numbers afterwards |
 | Audit | An auditor reads one financial year | One year, read only, narrower for a junior; a signed receipt for the audit file and a log for the company |
 | Hospitality | A hotel guest's own assistant runs the room | Rights from check-in to check-out without an app or an account; a budget for room service |
+| Administration | A month of purchase invoices, over two sessions and through a browser | The door reads and recomputes the e-invoices; nothing is booked or paid twice; a later session picks up where the earlier one stopped |
 
-Thirty scenarios are run end to end in the test suite, with simulated backends: [scenarios.md](https://github.com/stijnmollemans/axl/blob/main/docs/scenarios.md).
+Thirty-one scenarios are run end to end in the test suite, with simulated backends: [scenarios.md](https://github.com/stijnmollemans/axl/blob/main/docs/scenarios.md).
 Budgets, second signatures, withdrawals and receipts, also on small chips: [certainty.md](https://github.com/stijnmollemans/axl/blob/main/docs/certainty.md). How AXL compares with other protocols: [landscape-2026-12-20.md](https://github.com/stijnmollemans/axl/blob/main/docs/landscape-2026-12-20.md). Cases the others do not have: [more-use-cases-2026-12-20.md](https://github.com/stijnmollemans/axl/blob/main/docs/more-use-cases-2026-12-20.md).
-Old equipment: [old-devices.md](https://github.com/stijnmollemans/axl/blob/main/docs/old-devices.md). Small chips: [pico.md](https://github.com/stijnmollemans/axl/blob/main/docs/pico.md). Cars: [cars.md](https://github.com/stijnmollemans/axl/blob/main/docs/cars.md).
+Invoices, follow-up and the browser: [office.md](https://github.com/stijnmollemans/axl/blob/main/docs/office.md). Old equipment: [old-devices.md](https://github.com/stijnmollemans/axl/blob/main/docs/old-devices.md). Small chips: [pico.md](https://github.com/stijnmollemans/axl/blob/main/docs/pico.md). Cars: [cars.md](https://github.com/stijnmollemans/axl/blob/main/docs/cars.md).
 
 These examples are illustrations, not finished integrations yet. Measured gains per use case: [why-axl.md](https://github.com/stijnmollemans/axl/blob/main/docs/why-axl.md) ([Nederlands](https://github.com/stijnmollemans/axl/blob/main/docs/waarom-axl.md)).

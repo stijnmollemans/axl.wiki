@@ -33,8 +33,9 @@ AXL is built for repetitive work where speed and certainty matter.
 | Audit | An auditor reads one financial year | One year, read only, narrower for a junior; a signed receipt for the audit file and a log for the company |
 | Hospitality | A hotel guest's own assistant runs the room | Rights from check-in to check-out without an app or an account; a budget for room service |
 | Administration | A month of purchase invoices, over two sessions and through a browser | The door reads and recomputes the e-invoices; nothing is booked or paid twice; a later session picks up where the earlier one stopped |
+| Administration | The bank statement that proves the payments | The door reads the statement (CODA); an invoice is paid only from a line of it, never on the assistant's word; a double payment and money to another account are held for a person |
 
-Thirty-one scenarios are run end to end in the test suite, with simulated backends: [scenarios.md](https://github.com/stijnmollemans/axl/blob/main/docs/scenarios.md).
+Thirty-two scenarios are run end to end in the test suite, with simulated backends: [scenarios.md](https://github.com/stijnmollemans/axl/blob/main/docs/scenarios.md).
 Budgets, second signatures, withdrawals and receipts, also on small chips: [certainty.md](https://github.com/stijnmollemans/axl/blob/main/docs/certainty.md). How AXL compares with other protocols: [landscape-2026-12-20.md](https://github.com/stijnmollemans/axl/blob/main/docs/landscape-2026-12-20.md). Cases the others do not have: [more-use-cases-2026-12-20.md](https://github.com/stijnmollemans/axl/blob/main/docs/more-use-cases-2026-12-20.md).
 Invoices, follow-up and the browser: [office.md](https://github.com/stijnmollemans/axl/blob/main/docs/office.md). Old equipment: [old-devices.md](https://github.com/stijnmollemans/axl/blob/main/docs/old-devices.md). Small chips: [pico.md](https://github.com/stijnmollemans/axl/blob/main/docs/pico.md). Cars: [cars.md](https://github.com/stijnmollemans/axl/blob/main/docs/cars.md).
 
